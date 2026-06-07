@@ -1,0 +1,198 @@
+{
+  "aqiqah": {
+    "title": "Paket Aqiqah",
+    "packages": [
+      {
+        "id": "A",
+        "name": "Paket A",
+        "basePrice": 500000,
+        "nasiKotak": 0,
+        "priceWithNasi": 500000,
+        "description": "Paket dasar Aqiqah"
+      },
+      {
+        "id": "B",
+        "name": "Paket B",
+        "basePrice": 750000,
+        "nasiKotak": 0,
+        "priceWithNasi": 750000,
+        "description": "Paket standar Aqiqah"
+      },
+      {
+        "id": "C",
+        "name": "Paket C",
+        "basePrice": 1000000,
+        "nasiKotak": 0,
+        "priceWithNasi": 1000000,
+        "description": "Paket premium Aqiqah"
+      },
+      {
+        "id": "D",
+        "name": "Paket D",
+        "basePrice": 1250000,
+        "nasiKotak": 0,
+        "priceWithNasi": 1250000,
+        "description": "Paket deluxe Aqiqah"
+      },
+      {
+        "id": "E",
+        "name": "Paket E",
+        "basePrice": 1500000,
+        "nasiKotak": 0,
+        "priceWithNasi": 1500000,
+        "description": "Paket eksklusif Aqiqah"
+      }
+    ],
+    "notes": [
+      {
+        "id": 1,
+        "icon": "✓",
+        "title": "Syar'i Certified",
+        "description": "Semua proses sesuai dengan panduan Syariah Islam yang benar"
+      },
+      {
+        "id": 2,
+        "icon": "🐑",
+        "title": "Ternak Sendiri",
+        "description": "Hewan berkualitas premium dari peternakan sendiri"
+      },
+      {
+        "id": 3,
+        "icon": "🚚",
+        "title": "Gratis Ongkos",
+        "description": "Pengiriman gratis ke seluruh Malang dan sekitarnya"
+      },
+      {
+        "id": 4,
+        "icon": "⏰",
+        "title": "Siap Pengiriman",
+        "description": "Stok selalu tersedia, siap dikirim dalam 24 jam"
+      },
+      {
+        "id": 5,
+        "icon": "🍱",
+        "title": "Pemesanan Custom",
+        "description": "Pesan custom per nasi kotak Rp. 15.000/porsi"
+      }
+    ]
+  },
+  "qurban": {
+    "title": "Paket Qurban",
+    "kambing": [
+      {
+        "id": "kg-jantan",
+        "animal": "Kambing",
+        "variant": "Jantan Satuan",
+        "price": 1800000,
+        "promo": null,
+        "featured": false
+      },
+      {
+        "id": "kg-bundle",
+        "animal": "Kambing",
+        "variant": "Bundle Jantan + Betina",
+        "price": 3200000,
+        "promo": "Hemat Rp. 400rb",
+        "featured": true
+      }
+    ],
+    "domba": [
+      {
+        "id": "db-jantan",
+        "animal": "Domba",
+        "variant": "Jantan Satuan",
+        "price": 1200000,
+        "promo": null,
+        "featured": false
+      },
+      {
+        "id": "db-bundle",
+        "animal": "Domba",
+        "variant": "Bundle Jantan + Betina",
+        "price": 2000000,
+        "promo": "Hemat Rp. 400rb",
+        "featured": false
+      }
+    ]
+  },
+  "supply": {
+    "title": "Daging Hewan Potong - B2B Supply",
+    "items": [
+      {
+        "id": "ayam",
+        "name": "Daging Ayam Potong",
+        "emoji": "🐔",
+        "description": "Premium, fresh, siap olah",
+        "pricePerUnit": 45000,
+        "unit": "per kg",
+        "bulk": "Harga khusus untuk pembelian >= 10kg"
+      },
+      {
+        "id": "sapi",
+        "name": "Daging Sapi Premium",
+        "emoji": "🐄",
+        "description": "Sapi pilihan, premium cut",
+        "pricePerUnit": 120000,
+        "unit": "per kg",
+        "bulk": "Harga khusus untuk pembelian >= 20kg"
+      },
+      {
+        "id": "kambing",
+        "name": "Daging Kambing Segar",
+        "emoji": "🐐",
+        "description": "Tidak prengus, mudah diproses",
+        "pricePerUnit": 95000,
+        "unit": "per kg",
+        "bulk": "Harga khusus untuk pembelian >= 15kg"
+      },
+      {
+        "id": "domba",
+        "name": "Daging Domba Berkualitas",
+        "emoji": "🐑",
+        "description": "Empuk, rasa premium",
+        "pricePerUnit": 110000,
+        "unit": "per kg",
+        "bulk": "Harga khusus untuk pembelian >= 15kg"
+      },
+      {
+        "id": "sapi-cincang",
+        "name": "Sapi Cincang Siap Olah",
+        "emoji": "🥩",
+        "description": "Tanpa lemak, higienis",
+        "pricePerUnit": 135000,
+        "unit": "per kg",
+        "bulk": "Harga khusus untuk pembelian >= 25kg"
+      }
+    ]
+  },
+  "services": {
+    "additional": [
+      {
+        "id": "kulit-olah",
+        "name": "Olah Kulit",
+        "price": 150000,
+        "description": "Layanan pengolahan kulit hewan"
+      },
+      {
+        "id": "kambing-tambah",
+        "name": "Tambahan Kambing",
+        "price": 1800000,
+        "description": "Penambahan hewan kambing ke paket"
+      },
+      {
+        "id": "nasi-kotak-custom",
+        "name": "Nasi Kotak Custom",
+        "pricePerPortions": 15000,
+        "description": "Pesan nasi kotak sesuai kebutuhan, harga per porsi"
+      }
+    ]
+  },
+  "company": {
+    "name": "SAE Aqiqah",
+    "tagline": "Sempurna Syariatnya, Premium Sajiannya",
+    "whatsapp": "6282230611299",
+    "instagram": "@saeaqiqah",
+    "address": "Jl. Raya Ketangi No. 60, Tegalgondo, Malang",
+    "foundedYear": 2003
+  }
+}

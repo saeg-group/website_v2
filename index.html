@@ -1,0 +1,982 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SAE Aqiqah – Sempurna Syariatnya, Premium Sajiannya</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=DM+Sans:wght@300;400;500;600&family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/styles.css" />
+    <!-- NOTE: All CSS has been moved to css/styles.css for better maintainability -->
+  </head>
+  <body>
+    <!-- FLOATING WA BUTTON -->
+    <a
+      class="wa-float"
+      id="wa-float-btn"
+      href="#"
+      target="_blank"
+      title="Hubungi via WhatsApp"
+    >
+      <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+        <path
+          d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"
+        />
+      </svg>
+    </a>
+
+    <!-- NAV -->
+    <nav>
+      <a href="#" class="nav-logo">
+        <img
+          src="assets/images/logo.png"
+          alt="SAE Aqiqah Logo"
+          class="nav-logo-img"
+          onerror="this.style.display = 'none'"
+        />
+        <div class="nav-logo-text"><span>SAE</span> Aqiqah</div>
+      </a>
+      <ul class="nav-links">
+        <li>
+          <a href="index.html" style="color: #c41e3a; font-weight: 600"
+            >← Home</a
+          >
+        </li>
+        <li><a href="#produk">Produk</a></li>
+        <li><a href="#aqiqah">Aqiqah</a></li>
+        <li><a href="#qurban">Qurban</a></li>
+        <li><a href="#supply">Supply</a></li>
+        <li><a href="#pesan" class="nav-cta">Pesan Sekarang</a></li>
+      </ul>
+      <button
+        class="hamburger"
+        id="hamburger-btn"
+        aria-label="Toggle Menu"
+        aria-expanded="false"
+      >
+        Menu
+      </button>
+    </nav>
+
+    <!-- ===== HERO ===== -->
+    <section class="hero" id="hero">
+      <div class="hero-bg">
+        <div class="hero-bg-img placeholder"></div>
+      </div>
+      <div class="hero-red-line"></div>
+      <div class="hero-corner-deco"></div>
+
+      <div class="hero-content">
+        <!-- LEFT: COPY -->
+        <div class="hero-left">
+          <div class="hero-badge">Malang Raya & Jawa Timur</div>
+          <h1 class="hero-title">
+            Aqiqah &<br />
+            Qurban<br />
+            <span class="accent">100% Syar'i,</span><br />
+            <span class="gold">Tanpa Kompromi</span>
+          </h1>
+          <p class="hero-tagline">"Sempurna Syariatnya, Premium Sajiannya"</p>
+          <p class="hero-desc">
+            SAE Aqiqah hadir dengan kandang sendiri 11×30m, hewan dipilih
+            langsung & penyembelihan bisa disaksikan. 20 tahun pengalaman
+            menjamin amanah ibadah Anda.
+          </p>
+
+          <div class="hero-stats">
+            <div class="stat">
+              <div class="stat-num">20+</div>
+              <div class="stat-label">Tahun Pengalaman</div>
+            </div>
+            <div class="stat">
+              <div class="stat-num">100%</div>
+              <div class="stat-label">Syar'i & Transparan</div>
+            </div>
+            <div class="stat">
+              <div class="stat-num">60–75</div>
+              <div class="stat-label">Ekor Stok Kandang</div>
+            </div>
+          </div>
+
+          <div class="hero-actions">
+            <a href="#pesan" class="btn-primary"> ↓ Pesan Sekarang </a>
+            <a href="#produk" class="btn-secondary"> Lihat Produk </a>
+          </div>
+        </div>
+
+        <!-- RIGHT: FORM -->
+        <div class="hero-form-wrap" id="pesan">
+          <div class="form-card">
+            <h2 class="form-title">Pesan Sekarang</h2>
+            <p class="form-subtitle">GRATIS ONGKIR SE-MALANG RAYA</p>
+
+            <div class="form-group">
+              <label>Nama Lengkap *</label>
+              <input
+                type="text"
+                id="f-nama"
+                placeholder="Contoh: Ahmad Fauzi"
+                required
+              />
+            </div>
+
+            <div class="form-group">
+              <label>Alamat Pengiriman *</label>
+              <input
+                type="text"
+                id="f-alamat"
+                placeholder="Jl. / Kelurahan / Kecamatan / Kota"
+              />
+            </div>
+
+            <div class="form-group">
+              <label>Produk yang Dipesan *</label>
+              <select id="f-produk">
+                <option value="" disabled selected>-- Pilih Produk --</option>
+                <optgroup label="🐐 Aqiqah">
+                  <option
+                    value="Paket A Aqiqah (Sate 200 + Gule 40 Porsi) – Rp 2.000.000"
+                  >
+                    Paket A – Sate 200 + Gule 40 Porsi – Rp 2.000.000
+                  </option>
+                  <option value="Paket A + Nasi Kotak – Rp 2.480.000">
+                    Paket A + Nasi Kotak – Rp 2.480.000
+                  </option>
+                  <option
+                    value="Paket B Aqiqah (Sate 300 + Gule 60 Porsi) – Rp 2.300.000"
+                  >
+                    Paket B – Sate 300 + Gule 60 Porsi – Rp 2.300.000
+                  </option>
+                  <option value="Paket B + Nasi Kotak – Rp 3.020.000">
+                    Paket B + Nasi Kotak – Rp 3.020.000
+                  </option>
+                  <option
+                    value="Paket C Aqiqah (Sate 400 + Gule 70 Porsi) – Rp 2.700.000"
+                  >
+                    Paket C – Sate 400 + Gule 70 Porsi – Rp 2.700.000
+                  </option>
+                  <option value="Paket C + Nasi Kotak – Rp 3.540.000">
+                    Paket C + Nasi Kotak – Rp 3.540.000
+                  </option>
+                  <option
+                    value="Paket D Aqiqah (Sate 500 + Gule 90 Porsi) – Rp 3.000.000"
+                  >
+                    Paket D – Sate 500 + Gule 90 Porsi – Rp 3.000.000
+                  </option>
+                  <option value="Paket D + Nasi Kotak – Rp 4.080.000">
+                    Paket D + Nasi Kotak – Rp 4.080.000
+                  </option>
+                  <option
+                    value="Paket E Aqiqah (Sate 600 + Gule 100 Porsi) – Rp 3.500.000"
+                  >
+                    Paket E – Sate 600 + Gule 100 Porsi – Rp 3.500.000
+                  </option>
+                  <option value="Paket E + Nasi Kotak – Rp 4.700.000">
+                    Paket E + Nasi Kotak – Rp 4.700.000
+                  </option>
+                </optgroup>
+                <optgroup label="🐑 Kambing Qurban">
+                  <option
+                    value="Kambing Jantan Qurban – Rp 3.000.000 (Antar Malang Raya)"
+                  >
+                    Kambing Jantan Qurban – Rp 3.000.000
+                  </option>
+                  <option
+                    value="Paket Bundle Qurban Kambing (Jantan + Betina) – Rp 3.750.000"
+                  >
+                    Bundle Kambing Jantan + FREE Betina – Rp 3.750.000
+                  </option>
+                  <option value="Domba Jantan Qurban – Rp 2.000.000">
+                    Domba Jantan Qurban – Rp 2.000.000
+                  </option>
+                  <option
+                    value="Bundle Domba Qurban (Jantan + Betina) – Rp 3.500.000"
+                  >
+                    Bundle Domba Jantan + FREE Betina – Rp 3.500.000
+                  </option>
+                </optgroup>
+                <optgroup label="🥩 Supply Daging (B2B / Partai)">
+                  <option value="Daging Kambing Segar – Rp 150.000/kg">
+                    Daging Kambing Segar – Rp 150.000/kg
+                  </option>
+                  <option value="Iga Kambing – Rp 90.000/kg">
+                    Iga Kambing – Rp 90.000/kg
+                  </option>
+                  <option value="Tulang Gulean – Rp 80.000/kg">
+                    Tulang Gulean – Rp 80.000/kg
+                  </option>
+                  <option value="Kaki Kambing – Rp 50.000/stel (4 pcs)">
+                    Kaki Kambing – Rp 50.000/stel
+                  </option>
+                  <option value="Kepala Kambing – Rp 80.000 - 100.000/biji">
+                    Kepala Kambing – Rp 80.000 - 100.000/biji
+                  </option>
+                </optgroup>
+                <option value="Konsultasi / Tanya Harga">
+                  Konsultasi / Tanya Harga Dulu
+                </option>
+              </select>
+            </div>
+
+            <button class="btn-submit" onclick="submitOrder()">
+              📩 Kirim Pesanan
+            </button>
+
+            <a class="wa-cta" id="wa-link" href="#" onclick="sendWA(event)">
+              <svg
+                class="wa-icon"
+                viewBox="0 0 24 24"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <path
+                  d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"
+                />
+              </svg>
+              Kirim Pesan ke WhatsApp
+            </a>
+
+            <div class="form-trust">
+              🔒 Data anda aman · Respon cepat &lt; 5 menit
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="scroll-hint">
+        <div class="scroll-line"></div>
+        Scroll
+      </div>
+    </section>
+
+    <!-- TRUST BAR -->
+    <div class="trust-bar">
+      <div class="trust-item">
+        <span class="trust-icon">✦</span> 100% Syar'i & Bersertifikat
+      </div>
+      <div class="trust-item">
+        <span class="trust-icon">✦</span> Kandang Sendiri – Bisa Pilih Langsung
+      </div>
+      <div class="trust-item">
+        <span class="trust-icon">✦</span> Gratis Ongkir Malang Raya
+      </div>
+      <div class="trust-item">
+        <span class="trust-icon">✦</span> 20 Tahun Dipercaya Ribuan Keluarga
+      </div>
+      <div class="trust-item">
+        <span class="trust-icon">✦</span> Siap Kirim se-Jawa Timur
+      </div>
+    </div>
+
+    <!-- ===== PRODUK UTAMA ===== -->
+    <section class="products-section" id="produk">
+      <div class="container">
+        <div class="products-header fade-in">
+          <div class="section-label">Layanan Kami</div>
+          <h2 class="section-title">3 Produk Unggulan</h2>
+          <p class="section-desc">
+            Dari ibadah aqiqah yang khidmat hingga supply daging segar
+            berkualitas premium untuk kebutuhan bisnis Anda.
+          </p>
+        </div>
+
+        <div class="products-grid fade-in">
+          <!-- Aqiqah -->
+          <div
+            class="product-card"
+            onclick="
+              document
+                .getElementById('aqiqah')
+                .scrollIntoView({ behavior: 'smooth' })
+            "
+          >
+            <img
+              src="assets/images/product-aqiqah.jpg"
+              alt="Paket Aqiqah Premium SAE Aqiqah"
+              class="product-card-img"
+              data-product-type="aqiqah"
+              onerror="
+                this.outerHTML =
+                  '<div class=\'product-img-placeholder aqiqah\'>🐐</div>'
+              "
+            />
+            <div class="product-card-body">
+              <div class="product-num">01 / AQIQAH</div>
+              <h3 class="product-name">Aqiqah Premium</h3>
+              <p class="product-tagline">
+                Sate, gule, nasi kotak. Mulai Rp 2.000.000. Gratis ongkir Malang
+                Raya.
+              </p>
+              <a href="#aqiqah" class="product-cta">Lihat Paket →</a>
+            </div>
+          </div>
+
+          <!-- Qurban -->
+          <div
+            class="product-card"
+            onclick="
+              document
+                .getElementById('qurban')
+                .scrollIntoView({ behavior: 'smooth' })
+            "
+          >
+            <img
+              src="assets/images/product-qurban.jpg"
+              alt="Kambing Qurban SAE Aqiqah"
+              class="product-card-img"
+              data-product-type="qurban"
+              onerror="
+                this.outerHTML =
+                  '<div class=\'product-img-placeholder qurban\'>🐑</div>'
+              "
+            />
+            <div class="product-card-body">
+              <div class="product-num">02 / QURBAN</div>
+              <h3 class="product-name">Kambing & Domba Qurban</h3>
+              <p class="product-tagline">
+                Jantan 100% syar'i. Bisa antar. Promo Bundle FREE betina!
+              </p>
+              <a href="#qurban" class="product-cta">Lihat Harga →</a>
+            </div>
+          </div>
+
+          <!-- Supply -->
+          <div
+            class="product-card"
+            onclick="
+              document
+                .getElementById('supply')
+                .scrollIntoView({ behavior: 'smooth' })
+            "
+          >
+            <img
+              src="assets/images/product-supply.jpg"
+              alt="Supply Daging SAE Aqiqah"
+              class="product-card-img"
+              data-product-type="supply"
+              onerror="
+                this.outerHTML =
+                  '<div class=\'product-img-placeholder supply\'>🥩</div>'
+              "
+            />
+            <div class="product-card-body">
+              <div class="product-num">03 / SUPPLY B2B</div>
+              <h3 class="product-name">Supply Daging Segar</h3>
+              <p class="product-tagline">
+                Daging, iga, tulang, kepala & kaki. Harga partai terbaik di
+                Malang.
+              </p>
+              <a href="#supply" class="product-cta">Tanya Harga →</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== AQIQAH DETAIL ===== -->
+    <section class="aqiqah-section" id="aqiqah">
+      <div class="container">
+        <div class="aqiqah-header">
+          <div class="fade-in">
+            <div class="section-label">Layanan Aqiqah</div>
+            <h2 class="section-title">Paket Aqiqah<br />Lengkap & Berkah</h2>
+            <p class="section-desc" style="margin-bottom: 24px">
+              Kami menangani semua – dari pemilihan kambing, penyembelihan
+              syar'i, olahan sate & gule, hingga nasi kotak siap distribusi ke
+              tamu Anda.
+            </p>
+            <div
+              style="
+                background: rgba(196, 30, 58, 0.08);
+                border: 1px solid rgba(196, 30, 58, 0.2);
+                padding: 20px 24px;
+                border-left: 3px solid var(--red);
+              "
+            >
+              <p
+                style="
+                  font-size: 0.85rem;
+                  color: var(--off-white);
+                  line-height: 1.7;
+                "
+              >
+                <strong style="color: var(--red)"
+                  >Keunggulan SAE Aqiqah:</strong
+                >
+                Konsumen bisa
+                <strong>datang langsung & memilih kambing sendiri</strong> di
+                kandang kami. Penyembelihan dilakukan secara syar'i dan bisa
+                disaksikan. Hewan dijamin
+                <strong>cukup umur & sesuai syariat Islam.</strong>
+              </p>
+            </div>
+
+            <div class="aqiqah-notes">
+              <div class="note-item">
+                <span class="note-icon">📦</span>
+                <div>
+                  <strong>Isi Nasi Kotak:</strong><br />Nasi + Krupuk + Buah +
+                  Acar + Alat Makan
+                </div>
+              </div>
+              <div class="note-item">
+                <span class="note-icon">➕</span>
+                <div>
+                  <strong>Tambahan Kambing Jantan:</strong><br />Rp 500.000 – Rp
+                  800.000/ekor
+                </div>
+              </div>
+              <div class="note-item">
+                <span class="note-icon">🐏</span>
+                <div><strong>Olah Kulit:</strong><br />Rp 150.000 per ekor</div>
+              </div>
+              <div class="note-item">
+                <span class="note-icon">🚚</span>
+                <div><strong>Gratis Ongkir</strong> seluruh Malang Raya</div>
+              </div>
+              <div class="note-item">
+                <span class="note-icon">🍱</span>
+                <div>
+                  <strong>Pemesanan Custom per Nasi Kotak:</strong><br />Rp
+                  Mulai dari 15.000 per porsi
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="fade-in">
+            <div class="price-table">
+              <div class="price-table-header">
+                <span>Paket</span>
+                <span>Tanpa Nasi</span>
+                <span>+ Nasi Kotak</span>
+              </div>
+              <div class="price-row">
+                <span class="paket-name">Paket A</span>
+                <div>
+                  <span class="price">Rp 2.000.000</span><br /><span
+                    style="font-size: 0.72rem; color: var(--gray)"
+                    >Sate 200 · Gule 40P</span
+                  >
+                </div>
+                <span class="price-nasi">Rp 2.480.000</span>
+              </div>
+              <div class="price-row">
+                <span class="paket-name">Paket B</span>
+                <div>
+                  <span class="price">Rp 2.300.000</span><br /><span
+                    style="font-size: 0.72rem; color: var(--gray)"
+                    >Sate 300 · Gule 60P</span
+                  >
+                </div>
+                <span class="price-nasi">Rp 3.020.000</span>
+              </div>
+              <div
+                class="price-row"
+                style="background: rgba(196, 30, 58, 0.04)"
+              >
+                <span class="paket-name" style="color: var(--red-light)"
+                  >Paket C ⭐</span
+                >
+                <div>
+                  <span class="price">Rp 2.700.000</span><br /><span
+                    style="font-size: 0.72rem; color: var(--gray)"
+                    >Sate 400 · Gule 70P</span
+                  >
+                </div>
+                <span class="price-nasi">Rp 3.540.000</span>
+              </div>
+              <div class="price-row">
+                <span class="paket-name">Paket D</span>
+                <div>
+                  <span class="price">Rp 3.000.000</span><br /><span
+                    style="font-size: 0.72rem; color: var(--gray)"
+                    >Sate 500 · Gule 90P</span
+                  >
+                </div>
+                <span class="price-nasi">Rp 4.080.000</span>
+              </div>
+              <div class="price-row">
+                <span class="paket-name">Paket E</span>
+                <div>
+                  <span class="price">Rp 3.500.000</span><br /><span
+                    style="font-size: 0.72rem; color: var(--gray)"
+                    >Sate 600 · Gule 100P</span
+                  >
+                </div>
+                <span class="price-nasi">Rp 4.700.000</span>
+              </div>
+            </div>
+
+            <div style="margin-top: 24px; text-align: center">
+              <a
+                href="#pesan"
+                class="btn-primary"
+                style="width: 100%; justify-content: center"
+                >Pesan Paket Aqiqah →</a
+              >
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== QURBAN ===== -->
+    <section class="qurban-section" id="qurban">
+      <div class="container">
+        <div class="qurban-grid">
+          <div class="qurban-img-side fade-in">
+            <img
+              src="assets/images/qurban-main.png"
+              alt="Kambing Qurban SAE Aqiqah"
+              class="qurban-main-img"
+              onerror="
+                this.outerHTML =
+                  '<div class=\'qurban-img-placeholder\'>🐑</div>'
+              "
+            />
+            <div class="qurban-badge-float">FREE<br />BETINA!<br />⭐</div>
+          </div>
+
+          <div class="fade-in">
+            <div class="section-label">Qurban Idul Adha</div>
+            <h2 class="section-title">Kambing &<br />Domba Qurban</h2>
+            <p class="section-desc" style="margin-bottom: 8px">
+              Hewan jantan, sehat, cukup umur, dipilih langsung dari kandang
+              kami. Antar ke lokasi Anda di Malang Raya.
+            </p>
+            <p
+              style="
+                font-size: 0.82rem;
+                color: var(--gold);
+                margin-bottom: 24px;
+                font-style: italic;
+              "
+            >
+              ★ Promo terbatas: beli jantan, GRATIS betina!
+            </p>
+
+            <div class="qurban-packages">
+              <div class="qurban-pkg featured">
+                <div class="qurban-pkg-badge">TERLARIS</div>
+                <div class="qurban-animal">🐐 Kambing</div>
+                <div class="qurban-price-main">Rp 3.750.000</div>
+                <div class="qurban-price-promo">
+                  Bundle Jantan + FREE Betina
+                </div>
+                <div
+                  style="
+                    margin-top: 6px;
+                    font-size: 0.75rem;
+                    color: var(--gray);
+                  "
+                >
+                  Antar Malang Raya
+                </div>
+              </div>
+              <div class="qurban-pkg">
+                <div class="qurban-animal">🐐 Kambing Jantan</div>
+                <div class="qurban-price-main">Rp 3.000.000</div>
+                <div class="qurban-price-promo">Harga satuan</div>
+                <div
+                  style="
+                    margin-top: 6px;
+                    font-size: 0.75rem;
+                    color: var(--gray);
+                  "
+                >
+                  Antar Malang Raya
+                </div>
+              </div>
+              <div class="qurban-pkg featured">
+                <div class="qurban-pkg-badge">HEMAT</div>
+                <div class="qurban-animal">🐑 Domba</div>
+                <div class="qurban-price-main">Rp 3.500.000</div>
+                <div class="qurban-price-promo">
+                  Bundle Jantan + FREE Betina
+                </div>
+              </div>
+              <div class="qurban-pkg">
+                <div class="qurban-animal">🐑 Domba Jantan</div>
+                <div class="qurban-price-main">Rp 2.000.000</div>
+                <div class="qurban-price-promo">Harga satuan</div>
+              </div>
+            </div>
+
+            <div style="margin-top: 28px">
+              <a href="#pesan" class="btn-primary">Pesan Hewan Qurban →</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== SUPPLY ===== -->
+    <section class="supply-section" id="supply">
+      <div class="container">
+        <div class="supply-grid">
+          <div class="fade-in">
+            <div class="section-label">Kerjasama B2B</div>
+            <h2 class="section-title">Supply Daging<br />Segar & Karkas</h2>
+            <p class="section-desc" style="margin-bottom: 32px">
+              Harga partai terbaik di Malang. Cocok untuk warung sate, restoran,
+              katering, dan distributor daging. Supply chain 20 tahun menjamin
+              kualitas stabil.
+            </p>
+
+            <div class="supply-products">
+              <div class="supply-item">
+                <span class="supply-emoji">🥩</span>
+                <div>
+                  <div class="supply-name">Daging Kambing Segar</div>
+                  <div class="supply-desc">
+                    Segar harian · Kualitas premium untuk warung & katering
+                  </div>
+                </div>
+                <div class="supply-price">
+                  <div class="supply-price-main">
+                    Rp 150.000<span style="font-size: 0.7rem; font-weight: 400"
+                      >/kg</span
+                    >
+                  </div>
+                </div>
+              </div>
+              <div class="supply-item">
+                <span class="supply-emoji">🥩</span>
+                <div>
+                  <div class="supply-name">Iga Kambing</div>
+                  <div class="supply-desc">
+                    Iga segar untuk sop & hidangan spesial
+                  </div>
+                </div>
+                <div class="supply-price">
+                  <div class="supply-price-main">
+                    Rp 90.000<span style="font-size: 0.7rem; font-weight: 400"
+                      >/kg</span
+                    >
+                  </div>
+                </div>
+              </div>
+              <div class="supply-item">
+                <span class="supply-emoji">🦴</span>
+                <div>
+                  <div class="supply-name">Tulang Gulean</div>
+                  <div class="supply-desc">
+                    Tulang pilihan khusus untuk gule & kaldu
+                  </div>
+                </div>
+                <div class="supply-price">
+                  <div class="supply-price-main">
+                    Rp 80.000<span style="font-size: 0.7rem; font-weight: 400"
+                      >/kg</span
+                    >
+                  </div>
+                </div>
+              </div>
+              <div class="supply-item">
+                <span class="supply-emoji">🦴</span>
+                <div>
+                  <div class="supply-name">Kaki Kambing</div>
+                  <div class="supply-desc">
+                    Segar, halal · Isi 4 pcs per stel
+                  </div>
+                </div>
+                <div class="supply-price">
+                  <div class="supply-price-main">
+                    Rp 50.000<span style="font-size: 0.7rem; font-weight: 400"
+                      >/stel</span
+                    >
+                  </div>
+                </div>
+              </div>
+              <div class="supply-item">
+                <span class="supply-emoji">🦴</span>
+                <div>
+                  <div class="supply-name">Kepala Kambing</div>
+                  <div class="supply-desc">
+                    Segar, halal · Tergantung ukuran
+                  </div>
+                </div>
+                <div class="supply-price">
+                  <div class="supply-price-main">
+                    Rp 80.000 – 100.000<span
+                      style="font-size: 0.7rem; font-weight: 400"
+                      >/biji</span
+                    >
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div style="margin-top: 28px">
+              <a href="#pesan" class="btn-primary">Ajukan Kerjasama Supply →</a>
+            </div>
+          </div>
+
+          <div class="supply-right fade-in">
+            <div class="b2b-card">
+              <h3>Kenapa Pilih SAE Aqiqah untuk Supply?</h3>
+              <ul class="b2b-list">
+                <li>Kandang sendiri 11×30m — stok selalu tersedia</li>
+                <li>Harga grosir jauh di bawah pasar Malang</li>
+                <li>Supply chain 20 tahun, terbukti stabil</li>
+                <li>Daging segar, halal, bebas bahan pengawet</li>
+                <li>Pengiriman rutin bisa dijadwalkan</li>
+                <li>Bisa kombinasi produk (karkas + kepala + kaki)</li>
+                <li>Cocok: warung sate, katering, hotel, distributor</li>
+              </ul>
+            </div>
+            <div
+              style="
+                background: rgba(255, 255, 255, 0.03);
+                border: 1px solid rgba(255, 255, 255, 0.07);
+                padding: 24px;
+              "
+            >
+              <p
+                style="
+                  font-size: 0.8rem;
+                  color: var(--gray);
+                  line-height: 1.7;
+                  margin-bottom: 14px;
+                "
+              >
+                📍 <strong style="color: var(--white)">Lokasi Strategis</strong
+                ><br />
+                Jl. Notojoyo No.60, RT.27/RW.07, Dsn Ketangi, Tegalgondo, Kec. Karangploso, Kab. Malang 65158.<br />
+                (Belakang Kampus UMM 3 — mudah diakses)
+              </p>
+              <a
+                href="#pesan"
+                class="btn-secondary"
+                style="width: 100%; justify-content: center; font-size: 0.8rem"
+                >Hubungi Tim Supply Kami</a
+              >
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== USP ===== -->
+    <section class="usp-section">
+      <div class="container">
+        <div class="fade-in" style="text-align: center; margin-bottom: 0">
+          <div class="section-label" style="justify-content: center">
+            <div class="section-label::before"></div>
+            Keunggulan Kami
+          </div>
+          <h2 class="section-title">Mengapa SAE Aqiqah?</h2>
+          <p class="section-desc" style="margin: 0 auto">
+            Satu-satunya pilihan yang menggabungkan keabsahan syariat,
+            transparansi penuh, dan kualitas premium.
+          </p>
+        </div>
+
+        <div class="usp-grid">
+          <div class="usp-card fade-in">
+            <div class="usp-number">01</div>
+            <h3 class="usp-title">Kandang Sendiri 11×30m</h3>
+            <p class="usp-desc">
+              Bukan makelar! Kami punya kandang sendiri. Datang, pilih langsung
+              kambing Anda, lihat prosesnya. Transparansi total.
+            </p>
+          </div>
+          <div class="usp-card fade-in" style="transition-delay: 0.1s">
+            <div class="usp-number">02</div>
+            <h3 class="usp-title">
+              100% Syar'i – Cukup Umur & Sesuai Ketentuan
+            </h3>
+            <p class="usp-desc">
+              Setiap hewan dicek gigi (poel), usia, dan kesehatan. Tidak ada
+              hewan di bawah umur atau tidak memenuhi syarat ibadah.
+            </p>
+          </div>
+          <div class="usp-card fade-in" style="transition-delay: 0.2s">
+            <div class="usp-number">03</div>
+            <h3 class="usp-title">20 Tahun Dipercaya Ribuan Keluarga</h3>
+            <p class="usp-desc">
+              Pengalaman sejak lama melayani aqiqah, qurban, dan supply daging.
+              Track record dan supply chain yang sudah teruji.
+            </p>
+          </div>
+          <div class="usp-card fade-in" style="transition-delay: 0.3s">
+            <div class="usp-number">04</div>
+            <h3 class="usp-title">Gratis Ongkir Malang Raya</h3>
+            <p class="usp-desc">
+              Pesan dari mana saja di Malang Raya, kami antar ke tempat Anda.
+              Siap kirim se-Jawa Timur untuk order qurban.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== TESTIMONIAL ===== -->
+    <section class="testimonials-section">
+      <div class="container">
+        <div class="fade-in" style="text-align: center">
+          <div class="section-label" style="justify-content: center">
+            Testimoni
+          </div>
+          <h2 class="section-title">Kata Mereka</h2>
+        </div>
+        <div class="testi-grid">
+          <div class="testi-card fade-in">
+            <div class="testi-stars">★★★★★</div>
+            <p class="testi-text">
+              "Saya bisa pilih sendiri kambingnya, lihat disembelih, dan
+              dagingnya fresh banget. Aqiqah anak saya jadi berkesan dan tenang
+              di hati."
+            </p>
+            <div class="testi-author">
+              <div class="testi-avatar">R</div>
+              <div>
+                <div class="testi-name">Rizki A.</div>
+                <div class="testi-loc">Lowokwaru, Malang</div>
+              </div>
+            </div>
+          </div>
+          <div class="testi-card fade-in" style="transition-delay: 0.1s">
+            <div class="testi-stars">★★★★★</div>
+            <p class="testi-text">
+              "Warung sate saya pakai supply dari SAE Aqiqah. Harga partai jauh
+              lebih murah, daging segar, dan pasokan tidak pernah kosong."
+            </p>
+            <div class="testi-author">
+              <div class="testi-avatar">H</div>
+              <div>
+                <div class="testi-name">Hendra S.</div>
+                <div class="testi-loc">Pemilik Warung Sate, Malang</div>
+              </div>
+            </div>
+          </div>
+          <div class="testi-card fade-in" style="transition-delay: 0.2s">
+            <div class="testi-stars">★★★★★</div>
+            <p class="testi-text">
+              "Qurban tahun ini pakai SAE Aqiqah. Kambingnya besar, jantan, dan
+              dipastikan syar'i. Nasi kotaknya juga enak, tamu puas semua!"
+            </p>
+            <div class="testi-author">
+              <div class="testi-avatar">F</div>
+              <div>
+                <div class="testi-name">Fatimah N.</div>
+                <div class="testi-loc">Sukun, Malang</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== BOTTOM CTA ===== -->
+    <section class="cta-section">
+      <div class="container fade-in">
+        <div class="section-label" style="justify-content: center">
+          Ayo Mulai
+        </div>
+        <h2 class="section-title">Amanah Ibadah Anda<br />Dimulai dari Sini</h2>
+        <p class="section-desc">
+          Jangan tunda. Stok terbatas setiap musim. Pesan sekarang dan pastikan
+          aqiqah atau qurban Anda
+          <strong style="color: var(--white)"
+            >sah, berkualitas, dan berkah.</strong
+          >
+        </p>
+        <div class="cta-actions">
+          <a
+            href="#pesan"
+            class="btn-primary"
+            style="font-size: 0.9rem; padding: 16px 40px"
+            >📩 Pesan via Form</a
+          >
+          <a
+            href="https://wa.me/6282230611299?text=Assalamu%27alaikum%20SAE%20Aqiqah%2C%20saya%20ingin%20tanya%20info%20produk%20dan%20harga"
+            target="_blank"
+            class="wa-cta"
+            style="font-size: 0.85rem; padding: 16px 32px; width: auto"
+          >
+            <svg class="wa-icon" viewBox="0 0 24 24">
+              <path
+                d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"
+              />
+            </svg>
+            Chat WhatsApp Langsung
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== FOOTER ===== -->
+    <footer>
+      <div class="footer-grid">
+        <div>
+          <img
+            src="assets/logo-sae.png"
+            alt="SAE Aqiqah"
+            style="height: 48px; object-fit: contain"
+            onerror="this.style.display = 'none'"
+          />
+          <div class="footer-brand-name"><span>SAE</span> Aqiqah</div>
+          <div class="footer-tagline">
+            "Sempurna Syariatnya, Premium Sajiannya"
+          </div>
+          <p class="footer-desc">
+            Peternakan, Supply, dan Katering Aqiqah berbasis Syariah.
+            Berpengalaman 20 tahun melayani keluarga muslim Malang Raya dan Jawa
+            Timur.
+          </p>
+        </div>
+        <div>
+          <div class="footer-title">Layanan</div>
+          <ul class="footer-links">
+            <li><a href="#aqiqah">Paket Aqiqah</a></li>
+            <li><a href="#qurban">Kambing & Domba Qurban</a></li>
+            <li><a href="#supply">Supply Daging B2B</a></li>
+            <li><a href="#pesan">Pesan Sekarang</a></li>
+          </ul>
+        </div>
+        <div>
+          <div class="footer-title">Kontak & Lokasi</div>
+          <div class="footer-contact-item">
+            <span>📍</span>
+            <span
+              >Jl. Notojoyo No.60, RT.27/RW.07, Dsn Ketangi, Tegalgondo, Kec. Karangploso, Kab. Malang 65158</span
+            >
+          </div>
+          <div class="footer-contact-item">
+            <span>📱</span>
+            <span
+              ><a
+                href="https://wa.me/6282230611299"
+                style="color: inherit; text-decoration: none"
+                >Admin: 0822 3061 1299</a
+              ></span
+            >
+          </div>
+          <div class="footer-contact-item">
+            <span>📷</span>
+            <span
+              ><a
+                href="https://instagram.com/sae.aqiqah"
+                target="_blank"
+                style="color: inherit; text-decoration: none"
+                >@sae.aqiqah</a
+              ></span
+            >
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span
+          >© 2026 SAE Aqiqah – Malang, Jawa Timur. All rights reserved.</span
+        >
+        <span style="color: var(--gold)">Syar'i · Amanah · Excellent</span>
+      </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+  </body>
+</html>
